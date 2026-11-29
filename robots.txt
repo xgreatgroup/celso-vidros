@@ -1,3 +1,4 @@
 User-agent: *
-Disallow: /
-# Ambiente provisório; revisar antes de indexar.
+Allow: /
+
+Sitemap: https://celsovidros.com.br/sitemap.xml
