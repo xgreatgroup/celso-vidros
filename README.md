@@ -21,6 +21,6 @@ Página aberta no Pages e no domínio principal; www redirecionou para o domíni
 
 ## Pendências editoriais
 
-- As três páginas legais ainda contêm texto provisório. Revisar conteúdo com o responsável antes de indexação.
-- `index.html` mantém `noindex,follow`; `robots.txt` mantém `Disallow: /`. Após revisão das páginas legais, atualizar ambos e preencher `sitemap.xml`.
+- A homepage está liberada para indexação, com canonical HTTPS, `robots.txt` permitindo rastreamento e `sitemap.xml` contendo somente a URL principal.
+- As três páginas legais ainda contêm texto provisório e permanecem com `noindex,nofollow`, fora do sitemap. Revisar o conteúdo antes de liberá-las para indexação.
 - Monitorar a entrega de e-mail no provedor já configurado, sem alterar MX, SPF e serviços relacionados sem necessidade comprovada.
