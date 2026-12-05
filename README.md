@@ -19,8 +19,8 @@ Site institucional mantido pela XGreat.
 
 Página aberta no Pages e no domínio principal; www redirecionou para o domínio principal inclusive em página interna com parâmetro. HTTPS ativo. Imagens carregadas, links WhatsApp corretos, menu móvel funcional, galeria modal abriu, avançou e fechou; largura móvel sem rolagem horizontal.
 
-## Pendências editoriais
+## Páginas institucionais e indexação
 
-- A homepage está liberada para indexação, com canonical HTTPS, `robots.txt` permitindo rastreamento e `sitemap.xml` contendo somente a URL principal.
-- As três páginas legais ainda contêm texto provisório e permanecem com `noindex,nofollow`, fora do sitemap. Revisar o conteúdo antes de liberá-las para indexação.
+- A homepage e as páginas de privacidade, cookies e termos estão liberadas para indexação, cada uma com canonical HTTPS.
+- O `robots.txt` permite rastreamento e o `sitemap.xml` inclui as quatro URLs públicas.
 - Monitorar a entrega de e-mail no provedor já configurado, sem alterar MX, SPF e serviços relacionados sem necessidade comprovada.
